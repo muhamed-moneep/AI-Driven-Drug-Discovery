@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+rdkit
+xgboost
+lightgbm
+catboost
+matplotlib
+networkx
+gradio
